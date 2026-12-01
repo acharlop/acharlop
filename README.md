@@ -2,7 +2,7 @@
 
 **Hi, aviously I'm Avi.**
 
-Senior full-stack engineer and team lead. Ten years of shipping, remote since 2017. When I'm not coding I love motorcycles, running, and my kids. That list is sorted by speed, not importance.
+Full-stack & infra engineer. Simpler, faster custom software on infrastructure you own. Ten years of shipping, remote since 2017. When I'm not coding I love motorcycles, running, and my kids. That list is sorted by speed, not importance.
 
 The banner says "builder of thing." Singular. It started as a typo. I kept it, because one thing at a time is honestly the whole philosophy.
 
@@ -12,9 +12,9 @@ I play the long game: products that are still running in five years, teams that 
 
 **[WhoCards](https://whocards.cc)** · conversation cards for people who want to skip "so, what do you do?" I co-founded it and I'm the only engineer, so the Astro + Stripe storefront, the fulfillment automation across two shipping providers, and the iOS app in 14 languages (right-to-left included) are all my fault. ~600 orders shipped. Android is in closed testing, a phrase I have now been saying for a while.
 
-**[Closer](https://closer.earth)** · the platform behind regenerative co-living communities. I built the "one-click village": a whole community platform provisioned across six cloud providers from a single typed config. Setup went from a day to 12 minutes. A half-built village is a real, resumable state in the system, not an error somebody cleans up by hand at 11pm.
+**[Closer](https://closer.earth)** · the platform behind regenerative co-living communities. I built the "one-click village": a whole community platform provisioned across six cloud providers from a single typed config. Setup went from a day to about 10 minutes. A half-built village is a real, resumable state in the system, not an error somebody cleans up by hand at 11pm. Then I moved the live legacy JS API to typed tRPC, one slice at a time behind feature flags with end-to-end parity checks, and finished it without pausing product work.
 
-**[Vionlabs](https://vionlabs.com)** · hired and led a 4-engineer team that built a greenfield enterprise media portal while the old one stayed live and paying. 1.5M titles, 10M+ tags, searchable in milliseconds. We shipped something new before each of 4 trade shows and turned booth feedback into same-day releases. Turns out sales people are excellent product managers if you actually listen to them.
+**[Vionlabs](https://vionlabs.com)** · hired and led a 4-engineer team that built a greenfield enterprise media portal while the old one stayed live and paying. 1.5M titles, 10M+ tags, searchable in milliseconds. We shipped something new before each of 4 trade shows and turned booth feedback into same-day releases. Turns out sales people are excellent product managers if you actually listen to them. I also owned the GCP production platform in Terraform: Cloud Run, Cloud SQL, Pub/Sub and the IAM nobody else wanted to touch.
 
 More detail, case studies, and the resume live at [aviously.me](https://aviously.me).
 
@@ -38,7 +38,7 @@ What are you building? What's the duct-tape part of it that only one person know
 
 Email is best: [avicharlop@gmail.com](mailto:avicharlop@gmail.com) · [aviously.me](https://aviously.me) · [LinkedIn](https://linkedin.com/in/acharlop)
 
-Available for selective opportunities. "Selective" means interesting people and a worthwhile technical challenge.
+Open to [scoped client builds and part-time retainers](https://aviously.me/services/), and selective senior or team-lead roles.
 
 <details>
 <summary>What I've actually been typing lately (WakaTime, updates nightly)</summary>
